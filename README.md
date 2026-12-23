@@ -1,10 +1,10 @@
 # AliExpress Coupon Codes & Promo Codes December 2026 - Up to $70 Off
 
-**Last updated:** December 22, 2026
+**Last updated:** December 23, 2026
 
 These are the **AliExpress coupon codes and promo codes for December 2026**, for new and existing customers. The biggest are **$70 off $699+** (Global), **$58 off $420+** (USA only) and **C$103.28 off C$1,032+** in Canada. New accounts in the US get up to **$12 off** too.
 
-**Coupon dates:** December 22, 2026 to January 1, 2027.
+**Coupon dates:** December 23, 2026 to January 1, 2027.
 
 **December 20 update:** the amounts in 20 local currencies were checked again. AliExpress replaced the Global codes on December 17, and the new ones are in the tables below. New customers get $6 off $29+ and existing customers get $2 off $29+ with the same codes. The UK and Ukraine have their own tables, and new codes for the rest of Europe may be coming soon.
 
@@ -31,7 +31,7 @@ Every row has two codes for the same discount. One order takes one code.
 **Currency:** US dollar (USD)  
 **Works in:** Argentina, Australia, Bahrain, Bolivia, Brazil, Canada, Chile, Colombia, Costa Rica, El Salvador, Ghana, Hong Kong, Japan, Kenya, Kuwait, Malaysia, Martinique, Mexico, New Zealand, Oman, Peru, the Philippines, Puerto Rico, Qatar, Saudi Arabia, Sri Lanka, Ukraine, the United Arab Emirates, the United Kingdom, the United States and Vietnam
 
-**Coupon dates:** December 22, 2026 to January 1, 2027
+**Coupon dates:** December 23, 2026 to January 1, 2027
 
 ### Global New User Coupon Codes
 
@@ -69,7 +69,7 @@ The two $29+ offers work in most other countries too: new customers get $6 off a
 **Country:** United States  
 **Currency:** US dollar (USD)
 
-**Coupon dates:** December 22, 2026 to January 1, 2027
+**Coupon dates:** December 23, 2026 to January 1, 2027
 
 ### USA New User Coupon Codes
 
@@ -105,7 +105,7 @@ AliExpress accepts only one of the two codes in a row here. US orders can use th
 
 **Country:** Canada  
 **Currency:** Canadian dollar (CAD)  
-**Coupon dates:** December 22, 2026 to January 1, 2027
+**Coupon dates:** December 23, 2026 to January 1, 2027
 
 ### Canada New User Coupon Codes
 
@@ -138,7 +138,7 @@ AliExpress accepts only one of the two codes in a row here. US orders can use th
 
 **Country:** Saudi Arabia  
 **Currency:** Saudi riyal (SAR)  
-**Coupon dates:** December 22, 2026 to January 1, 2027
+**Coupon dates:** December 23, 2026 to January 1, 2027
 
 ### Saudi Arabia New User Coupon Codes
 
@@ -171,7 +171,7 @@ AliExpress accepts only one of the two codes in a row here. US orders can use th
 
 **Country:** United Kingdom  
 **Currency:** British pound (GBP)  
-**Coupon dates:** December 22, 2026 to January 1, 2027
+**Coupon dates:** December 23, 2026 to January 1, 2027
 
 ### UK New User Coupon Codes
 
@@ -204,7 +204,7 @@ AliExpress accepts only one of the two codes in a row here. US orders can use th
 
 **Country:** Ukraine  
 **Currency:** hryvnia (UAH)  
-**Coupon dates:** December 22, 2026 to January 1, 2027
+**Coupon dates:** December 23, 2026 to January 1, 2027
 
 ### Ukraine New User Coupon Codes
 
@@ -237,7 +237,7 @@ AliExpress accepts only one of the two codes in a row here. US orders can use th
 
 **Country:** Australia  
 **Currency:** Australian dollar (AUD)  
-**Coupon dates:** December 22, 2026 to January 1, 2027
+**Coupon dates:** December 23, 2026 to January 1, 2027
 
 ### Australia New User Coupon Codes
 
@@ -270,7 +270,7 @@ AliExpress accepts only one of the two codes in a row here. US orders can use th
 
 **Country:** United Arab Emirates  
 **Currency:** UAE dirham (AED)  
-**Coupon dates:** December 22, 2026 to January 1, 2027
+**Coupon dates:** December 23, 2026 to January 1, 2027
 
 ### UAE New User Coupon Codes
 
@@ -303,7 +303,7 @@ AliExpress accepts only one of the two codes in a row here. US orders can use th
 
 **Country:** Oman  
 **Currency:** Omani rial (OMR)  
-**Coupon dates:** December 22, 2026 to January 1, 2027
+**Coupon dates:** December 23, 2026 to January 1, 2027
 
 ### Oman New User Coupon Codes
 
@@ -336,7 +336,7 @@ AliExpress accepts only one of the two codes in a row here. US orders can use th
 
 **Country:** Kuwait  
 **Currency:** Kuwaiti dinar (KWD)  
-**Coupon dates:** December 22, 2026 to January 1, 2027
+**Coupon dates:** December 23, 2026 to January 1, 2027
 
 ### Kuwait New User Coupon Codes
 
@@ -369,7 +369,7 @@ AliExpress accepts only one of the two codes in a row here. US orders can use th
 
 **Country:** Qatar  
 **Currency:** Qatari riyal (QAR)  
-**Coupon dates:** December 22, 2026 to January 1, 2027
+**Coupon dates:** December 23, 2026 to January 1, 2027
 
 ### Qatar New User Coupon Codes
 
@@ -402,7 +402,7 @@ AliExpress accepts only one of the two codes in a row here. US orders can use th
 
 **Country:** Bahrain  
 **Currency:** Bahraini dinar (BHD)  
-**Coupon dates:** December 22, 2026 to January 1, 2027
+**Coupon dates:** December 23, 2026 to January 1, 2027
 
 ### Bahrain New User Coupon Codes
 
@@ -435,7 +435,7 @@ AliExpress accepts only one of the two codes in a row here. US orders can use th
 
 **Country:** Brazil  
 **Currency:** Brazilian real (BRL)  
-**Coupon dates:** December 22, 2026 to January 1, 2027
+**Coupon dates:** December 23, 2026 to January 1, 2027
 
 ### Brazil New User Coupon Codes
 
@@ -468,7 +468,7 @@ AliExpress accepts only one of the two codes in a row here. US orders can use th
 
 **Country:** Mexico  
 **Currency:** Mexican peso (MXN)  
-**Coupon dates:** December 22, 2026 to January 1, 2027
+**Coupon dates:** December 23, 2026 to January 1, 2027
 
 ### Mexico New User Coupon Codes
 
@@ -501,7 +501,7 @@ AliExpress accepts only one of the two codes in a row here. US orders can use th
 
 **Country:** Chile  
 **Currency:** Chilean peso (CLP)  
-**Coupon dates:** December 22, 2026 to January 1, 2027
+**Coupon dates:** December 23, 2026 to January 1, 2027
 
 ### Chile New User Coupon Codes
 
@@ -534,7 +534,7 @@ AliExpress accepts only one of the two codes in a row here. US orders can use th
 
 **Country:** Japan  
 **Currency:** Japanese yen (JPY)  
-**Coupon dates:** December 22, 2026 to January 1, 2027
+**Coupon dates:** December 23, 2026 to January 1, 2027
 
 ### Japan New User Coupon Codes
 
@@ -567,7 +567,7 @@ AliExpress accepts only one of the two codes in a row here. US orders can use th
 
 **Country:** New Zealand  
 **Currency:** New Zealand dollar (NZD)  
-**Coupon dates:** December 22, 2026 to January 1, 2027
+**Coupon dates:** December 23, 2026 to January 1, 2027
 
 ### New Zealand New User Coupon Codes
 
@@ -600,7 +600,7 @@ AliExpress accepts only one of the two codes in a row here. US orders can use th
 
 **Country:** Colombia  
 **Currency:** Colombian peso (COP)  
-**Coupon dates:** December 22, 2026 to January 1, 2027
+**Coupon dates:** December 23, 2026 to January 1, 2027
 
 ### Colombia New User Coupon Codes
 
@@ -633,7 +633,7 @@ AliExpress accepts only one of the two codes in a row here. US orders can use th
 
 **Country:** Peru  
 **Currency:** Peruvian sol (PEN)  
-**Coupon dates:** December 22, 2026 to January 1, 2027
+**Coupon dates:** December 23, 2026 to January 1, 2027
 
 ### Peru New User Coupon Codes
 
@@ -666,7 +666,7 @@ AliExpress accepts only one of the two codes in a row here. US orders can use th
 
 **Country:** Hong Kong  
 **Currency:** Hong Kong dollar (HKD)  
-**Coupon dates:** December 22, 2026 to January 1, 2027
+**Coupon dates:** December 23, 2026 to January 1, 2027
 
 ### Hong Kong New User Coupon Codes
 
@@ -699,7 +699,7 @@ AliExpress accepts only one of the two codes in a row here. US orders can use th
 
 **Country:** Malaysia  
 **Currency:** Malaysian ringgit (MYR)  
-**Coupon dates:** December 22, 2026 to January 1, 2027
+**Coupon dates:** December 23, 2026 to January 1, 2027
 
 ### Malaysia New User Coupon Codes
 
@@ -732,7 +732,7 @@ AliExpress accepts only one of the two codes in a row here. US orders can use th
 
 **Country:** Philippines  
 **Currency:** Philippine peso (PHP)  
-**Coupon dates:** December 22, 2026 to January 1, 2027
+**Coupon dates:** December 23, 2026 to January 1, 2027
 
 ### Philippines New User Coupon Codes
 
@@ -769,11 +769,11 @@ The Global codes work in the [UK](#aliexpress-uk-coupon-codes) and in [Ukraine](
 
 ## AliExpress Sale Calendar December 2026
 
-| Sale | Dates | On December 22 |
+| Sale | Dates | On December 23 |
 | --- | --- | --- |
-| [Global codes](#aliexpress-global-coupon-codes) | December 22, 2026 to January 1, 2027 | On now |
-| [USA codes](#aliexpress-usa-coupon-codes) | December 22, 2026 to January 1, 2027 | On now |
-| [USA new user codes](#usa-new-user-coupon-codes) | December 22, 2026 to January 1, 2027 | On now |
+| [Global codes](#aliexpress-global-coupon-codes) | December 23, 2026 to January 1, 2027 | On now |
+| [USA codes](#aliexpress-usa-coupon-codes) | December 23, 2026 to January 1, 2027 | On now |
+| [USA new user codes](#usa-new-user-coupon-codes) | December 23, 2026 to January 1, 2027 | On now |
 | Brand Day | December 20 to 23, 2026 | On now |
 | Payday | December 25 to 28, 2026 | Coming up |
 | Snowfall Offers | December 15 to 18, 2026 | Ended |
